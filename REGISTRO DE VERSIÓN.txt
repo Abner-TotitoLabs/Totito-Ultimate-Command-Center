@@ -1,0 +1,13 @@
+📦 TOTITO LABS - HISTORIAL DE ACTUALIZACIONES
+
+Versión 3.0 (Edición Guatemala Prime)
+
+NÚCLEO IA: Implementación del motor táctico A.R.T.E.M.I.S. para el modo contra la computadora.
+
+SEGURIDAD: Supervisión total de procesos por W.E.N.D.Y. (Predadora de Errores).
+
+MARCA: Sello de calidad oficial de Totito Labs integrado en la interfaz.
+
+ACTUALIZACIÓN: Corregido el error de los "pinceles" en el Buscaminas.
+
+LOCALIZACIÓN: Orgullosamente desarrollado en Guastatoya, El Progreso.

@@ -1,0 +1,42 @@
+📜 LICENCIA DE USO: PROTOCOLO TOTITO LABS
+SOFTWARE: Centro de Comando Ultimate v3.0
+
+AUTOR: A.B.N.E.R. (Ingeniero en Jefe)
+
+SUPERVISIÓN: W.E.N.D.Y. (Predadora de Errores)
+
+"Este software es entregado de forma gratuita como un tributo al ingenio y la tecnología de Guatemala Prime. Se otorga permiso para jugar, compartir y forjar este código. Queda prohibido remover los créditos de Wendy o intentar sabotear el sistema. Este programa es el sello de calidad de Totito Labs."
+
+🛠️ GUÍA DE INSTALACIÓN: MOTOR PYTHON 3
+Para que el Centro de Comando y el Totito Forge funcionen en una computadora nueva, sigue estos pasos de "Nivel Operador":
+
+DESCARGA DEL NÚCLEO:
+
+Ve a la página oficial: python.org/downloads
+
+Presiona el botón amarillo que dice "Download Python 3.x.x".
+
+INSTALACIÓN CRÍTICA (¡IMPORTANTE!):
+
+Abre el instalador que descargaste.
+
+⚠️ PASO DE ORO: Antes de darle a "Install Now", debes marcar la casilla que dice: "Add Python to PATH". (Si no marcas esto, Wendy no podrá encontrar el motor y el sistema fallará).
+
+Ahora sí, presiona "Install Now".
+
+ACTIVACIÓN DE LIBRERÍAS (BIBLIOTECAS):
+
+Tu Centro de Comando usa customtkinter y Pillow. Para instalarlas, abre la "Símbolo del Sistema" (CMD) y escribe estos comandos uno por uno:
+
+Bash
+
+pip install customtkinter
+
+pip install Pillow
+VERIFICACIÓN:
+
+Escribe python --version en la consola. Si responde con un número, ¡estás listo para la acción!
+
+Si no quieres instalar todo esto en otras computadoras, usa mi Totito Forge V15.2. El convertidor empaquetará todo lo anterior en un solo archivo .EXE que funcionará en cualquier lugar sin necesidad de instalar Python. ¡Ese es el poder de la Forja! 
+
+hecho en Guatemala en Guastatoya con mucho amor al mundo de programación
